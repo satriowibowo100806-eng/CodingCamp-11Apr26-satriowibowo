@@ -1,0 +1,114 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 20px;
+
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  margin-bottom: 5px;
+  color: #444;
+}
+
+#date {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* TIMER */
+#time {
+  font-size: 48px;
+  margin: 15px 0;
+  color: #ff6b6b;
+}
+
+/* BUTTON */
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5848e5;
+  transform: scale(1.05);
+}
+
+/* INPUT */
+input {
+  padding: 10px;
+  width: 65%;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+/* SECTION */
+.todo, .links {
+  margin-top: 25px;
+}
+
+/* TASK */
+li {
+  list-style: none;
+  background: #f5f5f5;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-15px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* LINK */
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

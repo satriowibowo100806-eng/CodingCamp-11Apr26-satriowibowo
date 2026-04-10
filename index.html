@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Life Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- INPUT NAMA -->
+    <div class="name-box">
+      <input type="text" id="nameInput" placeholder="Enter your name">
+      <button onclick="saveName()">Save</button>
+    </div>
+
+    <!-- GREETING -->
+    <h1 id="greeting"></h1>
+    <p id="date"></p>
+
+    <!-- TIMER -->
+    <div class="timer">
+      <h2 id="time">25:00</h2>
+      <button onclick="startTimer()">Start</button>
+      <button onclick="stopTimer()">Stop</button>
+      <button onclick="resetTimer()">Reset</button>
+    </div>
+
+    <!-- TODO LIST -->
+    <div class="todo">
+      <h2>To-Do List</h2>
+      <input type="text" id="taskInput" placeholder="Add task">
+      <button onclick="addTask()">Add</button>
+      <ul id="taskList"></ul>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="links">
+      <h2>Quick Links</h2>
+      <input type="text" id="linkInput" placeholder="Enter URL">
+      <button onclick="addLink()">Add Link</button>
+      <div id="linkList"></div>
+    </div>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
